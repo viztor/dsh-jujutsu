@@ -6,6 +6,14 @@ summary of the state before release-please took over — kept because the commit
 it would have read were never written in conventional form, so there is nothing
 for the bot to reconstruct.
 
+## [0.5.1](https://github.com/viztor/dsh-jujutsu/compare/v0.5.0...v0.5.1) (2026-11-30)
+
+### Miscellaneous Chores
+
+- **deps:** upgrade to the DSH 0.2.3-alpha.3 line, Cordis 4.2 and React 19 ([20d5c767](https://github.com/viztor/dsh-jujutsu/commit/20d5c76750fcb0c4404c20b9f7dbc4146a57b929))
+- **release:** gate the packaged artifact on the release pull request ([1250195e](https://github.com/viztor/dsh-jujutsu/commit/1250195ee1e2e7e30c26d7f594434689cdf545eb))
+- **docs:** how to recover a publish that failed after the tag ([5c291f89](https://github.com/viztor/dsh-jujutsu/commit/5c291f8971312d1a4691d609103042d877f3b850))
+
 ## [0.5.0](https://github.com/viztor/dsh-jujutsu/compare/v0.4.2...v0.5.0) (2026-11-28)
 
 ### Features
