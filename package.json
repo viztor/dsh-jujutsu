@@ -58,6 +58,8 @@
   "scripts": {
     "build": "tsc -p tsconfig.build.json && vp pack && node scripts/name-client-bundle.ts",
     "check": "vp check",
+    "check:dead-code": "knip --include files,dependencies",
+    "knip:audit": "knip --include exports,types --no-exit-code",
     "package-check": "node scripts/check.ts",
     "ci": "vp run gate",
     "lint": "vp lint",
@@ -65,7 +67,7 @@
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "vp run ci",
     "prepare": "vp run build",
-    "gate": "vp check && vp run build && vp test run && vp run package-check",
+    "gate": "vp check && vp run check:dead-code && vp run build && vp test run && vp run package-check",
     "version:patch": "vp pm version patch --no-git-checks",
     "version:minor": "vp pm version minor --no-git-checks",
     "version:major": "vp pm version major --no-git-checks"
@@ -74,16 +76,16 @@
     "@deepseek-ai/schemastery": "3.19.0"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "~4.2.0-alpha.2",
-    "@deepseek-ai/dsh-agent": "0.2.3-alpha.3",
-    "@deepseek-ai/dsh-client-ui-primitives": "0.2.3-alpha.3",
-    "@deepseek-ai/dsh-fs": "0.2.3-alpha.3",
-    "@deepseek-ai/dsh-llm": "0.2.3-alpha.3",
-    "@deepseek-ai/dsh-shell": "0.2.3-alpha.3",
-    "@deepseek-ai/dsh-system-prompt": "0.2.3-alpha.3",
-    "@deepseek-ai/dsh-tools": "0.2.3-alpha.3",
+    "@deepseek-ai/cordis": "~4.2.0-alpha.3",
+    "@deepseek-ai/dsh-agent": "0.2.3-alpha.4",
+    "@deepseek-ai/dsh-client-ui-primitives": "0.2.3-alpha.4",
+    "@deepseek-ai/dsh-llm": "0.2.3-alpha.4",
+    "@deepseek-ai/dsh-shell": "0.2.3-alpha.4",
+    "@deepseek-ai/dsh-system-prompt": "0.2.3-alpha.4",
+    "@deepseek-ai/dsh-tools": "0.2.3-alpha.4",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
+    "knip": "^6.51.0",
     "react": "^19.3.1",
     "typescript": "^7.0.2",
     "vite-plus": "1.9.0",
@@ -96,6 +98,7 @@
   },
   "icon": "./icon.svg",
   "engines": {
+    "dsh": "^0.2.0-rc.1 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-alpha.2 <0.2.4-0",
     "node": ">=24"
   },
   "packageManager": "pnpm@12.26.0",
