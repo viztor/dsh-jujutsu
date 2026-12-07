@@ -8,10 +8,9 @@ for the bot to reconstruct.
 
 ## [0.5.2](https://github.com/viztor/dsh-jujutsu/compare/v0.5.1...v0.5.2) (2026-12-07)
 
-
 ### Bug Fixes
 
-* **deps:** support DSH 0.2.3-alpha.4 alongside 0.2.2-rc.5 ([5e799ea](https://github.com/viztor/dsh-jujutsu/commit/5e799ea8e15f0369c99368d0537492d57f438628))
+- **deps:** support DSH 0.2.3-alpha.4 alongside 0.2.2-rc.5 ([5e799ea](https://github.com/viztor/dsh-jujutsu/commit/5e799ea8e15f0369c99368d0537492d57f438628))
 
 ## [0.5.1](https://github.com/viztor/dsh-jujutsu/compare/v0.5.0...v0.5.1) (2026-11-30)
 
